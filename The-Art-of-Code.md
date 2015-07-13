@@ -1,6 +1,6 @@
 ###  Comments
 
-* **//TODO -**
+* **//TODO -**  use for things that have to happen, but I can't do immediately.
 * **//HAX -**
 * **//FIXME -**
 
