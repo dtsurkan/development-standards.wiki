@@ -11,6 +11,6 @@
 - (void)viewDidLoad {
     [super viewDidLoad];
 
-    //TODO create method for render content by dtsurkan
+    //TODO:(dtsurkan) 2015-07-12 create method for render content 
 }
 ```
