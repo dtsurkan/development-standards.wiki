@@ -4,9 +4,9 @@
 * **//HAX -**
 * **//FIXME -**
 
-//TODO and //FIXME are self-explanatory — though the latter generates a compiler warning and must be resolved before our next release. 
+**//TODO** and **//FIXME** are self-explanatory — though the latter generates a compiler warning and must be resolved before our next release. 
 
-//HAX comments are where things get interesting.
+**//HAX** comments are where things get interesting.
 ```Objective-c
 - (void)viewDidLoad {
     [super viewDidLoad];
