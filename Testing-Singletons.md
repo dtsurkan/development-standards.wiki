@@ -1,5 +1,3 @@
-### Testing Singletons
-
 MySingleton.h
 ```Objective-c
 //
