@@ -41,3 +41,55 @@ MySingleton.m
 
 @end
 ``` 
+
+SingletonTests
+```Objective-c
+//
+//  SingletonTests.m
+//
+
+#import <XCTest/XCTest.h>
+#import "MySingleton.h"
+
+@interface SingletonTests : XCTestCase
+@end
+
+@implementation SingletonTests
+
+#pragma mark - helper methods
+
+- (MySingleton *)createUniqueInstance {
+    return [[SingletonByChoice alloc] init];
+}
+
+- (MySingleton *)getSharedInstance {
+    return [MySingleton sharedInstance];
+}
+
+#pragma mark - tests
+
+- (void)testSingletonSharedInstanceCreated {
+    XCTAssertNotNil([self getSharedInstance]);
+}
+
+- (void)testSingletonUniqueInstanceCreated {
+    XCTAssertNotNil([self createUniqueInstance]);
+}
+
+- (void)testSingletonReturnsSameSharedInstanceTwice {
+    MySingleton *s1 = [self getSharedInstance];
+    XCTAssertEqual(s1, [self getSharedInstance]);
+}
+
+- (void)testSingletonSharedInstanceSeparateFromUniqueInstance {
+    MySingleton *s1 = [self getSharedInstance];
+    XCTAssertNotEqual(s1, [self createUniqueInstance]);
+}
+
+- (void)testSingletonReturnsSeparateUniqueInstances {
+    MySingleton *s1 = [self createUniqueInstance];
+    XCTAssertNotEqual(s1, [self createUniqueInstance]);
+}
+
+@end
+``` 
