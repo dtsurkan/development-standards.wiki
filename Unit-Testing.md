@@ -1,16 +1,19 @@
 ### Testing Singletons
 
-> 
+```Objective-c
 //
-//  SingletonByChoice.h
+//  MySingleton.h
 //
-//  This class provides basic Singleton By Choice functionality.
+//  This class provides basic Singleton functionality.
 //  It is intended for use as a parent class for singletons.
 
 #import <Foundation/Foundation.h>
 
-@interface SingletonByChoice : NSObject
+@interface MySingleton : NSObject
 
 + (instancetype)sharedInstance;
 
 @end
+``` 
+
+
